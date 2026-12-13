@@ -1,8 +1,12 @@
+# This directory replaces the org's issue forms as a whole: it exists for
+# maintainance-event.md, which Upptime reads to schedule a maintenance window.
+# Problems with the app itself belong in the support repository.
 blank_issues_enabled: true
 contact_links:
-  - name: Feature requests and ideas
-    url: https://github.com/orgs/upptime/discussions/new?category=ideas
-    about: Suggest an idea for this project
-  - name: Questions
-    url: https://github.com/orgs/upptime/discussions/new?category=q-a
-    about: Please ask and answer questions here
+  - name: Something wrong with Ripple Effect itself
+    url: https://github.com/ConnectingTheDots-DCWK/ripple_effect_support/issues
+    about: Bugs, questions and feature requests for the app go to its support repository.
+  # From the org default (ConnectingTheDots-DCWK/.github).
+  - name: Security vulnerability
+    url: https://github.com/ConnectingTheDots-DCWK/.github/security/policy
+    about: Report privately through a GitHub security advisory, never in a public issue. See the security policy.

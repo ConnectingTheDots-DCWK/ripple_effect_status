@@ -1,0 +1,30 @@
+# ConnectingTheDots action pinning: GitHub's own actions and our reusable workflows
+# on major tags, every other action on a full commit SHA (with a '# vX.Y.Z' comment).
+#
+# The eight Upptime workflows are generated: update-template.yml deletes and
+# rewrites them from .upptimerc.yml every night, so a fix made here would be
+# undone by the next run. Their findings are ignored by file name; security.yml
+# and any workflow added by hand are still checked in full.
+rules:
+  unpinned-uses:
+    config:
+      policies:
+        "actions/*": ref-pin
+        "github/*": ref-pin
+        "ConnectingTheDots-DCWK/*": ref-pin
+        "*": hash-pin
+    ignore: &upptime
+      - graphs.yml
+      - response-time.yml
+      - setup.yml
+      - site.yml
+      - summary.yml
+      - update-template.yml
+      - updates.yml
+      - uptime.yml
+  github-app:
+    ignore: *upptime
+  artipacked:
+    ignore: *upptime
+  excessive-permissions:
+    ignore: *upptime
